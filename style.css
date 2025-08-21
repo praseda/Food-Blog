@@ -1,0 +1,103 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    width: 100%;
+    margin: 0 auto;
+}
+
+.m1,.m2,.m3{
+    padding: 40px;
+
+}
+.menu{
+    display: flex;
+    justify-content: space-between;
+    background-color: white;
+    font-size: 30px;
+    position: fixed;
+     width: 100%;
+    /* padding: 10px; */ 
+    top: 0;
+    left: 0;
+}
+.d1,.d2{
+    margin-top: 100px;
+    display: flex;
+    justify-content: space-around;
+    width: 500px;
+    padding: 20px;
+}
+.child{
+    /* width: 200px; */
+    margin: 80px;
+    
+}
+.head{
+    text-align: center;
+    font-weight: 200;
+    font-size: 30px;
+
+}
+.details{
+    margin-top: 10px;
+}
+
+img{
+    margin: 10px 10px 10px 10px;
+}
+#chef{
+    width: 80%;
+    margin: 0 auto;
+    text-align: center;
+    border-bottom: 1px solid rgb(98, 95, 95);
+}
+#chef img{
+    margin-top: 70px;
+}
+#chef p{
+    padding: 20px;
+
+}
+
+#chef{
+    padding: 20px;
+
+}
+
+/* #footer{
+    width: auto;
+} */
+
+.footer{
+    width: 80%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-evenly;
+}
+.f1,.f2,.f3{
+    margin-top: 20px;
+    width: 400px;
+    padding: 30px;
+}
+.f1{
+    margin-top: 20px;
+
+}
+.f2{
+    margin-top: 20px;
+
+}
+.f3{
+    margin-top: 20px;
+
+}
+.fhead{
+    font-size: 30px;
+}
+.fdetail{
+    margin-top: 10px;
+    
+}
